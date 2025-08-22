@@ -1,22 +1,20 @@
-# Install My iOS App (.ipa) with AltStore
+# Install my Music Player app (.ipa) with AltStore
 
-This guide shows how to install the provided `.ipa` file on your iPhone using **AltStore**.  
+A simple music player built with SwiftUI for iOS.  
 You must use your own Apple ID to sign the app (free Apple ID works, expires every 7 days).  
 
 ---
 
-## 1. Download the .ipa
-- Download from: [Google Drive link here]  
+## 1. Download my [[.ipa file](https://drive.google.com/file/d/1S5p0V9eUeg8OjJMhYMZqjQ38g6GkDW9g/view?usp=sharing)]  
 
 Save the file into the **Files app** on your iPhone.
 
 ---
 
 ## 2. Install AltStore
-1. On your computer (Mac or Windows), download **AltServer**:  
-   👉 [https://altstore.io](https://altstore.io)  
+1. Download [**AltServer**](https://altstore.io)  
 2. Connect your iPhone via USB.  
-3. Open AltServer → `Install AltStore → [Your iPhone]`.  
+3. Open AltServer → `Install AltStore... → [Your iPhone]`.  
 4. On iPhone, go to:  
    `Settings → General → VPN & Device Management → Trust <Your Apple ID>`.  
 
